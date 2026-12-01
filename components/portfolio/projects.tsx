@@ -7,7 +7,7 @@ const projects = [
     description:
       "Simulacion de la tienda virtual de Adidas. Aplicacion fullstack con catalogo de productos, carrito de compras, autenticacion y panel de administracion.",
     tech: ["React", "Redux", "Java", "Spring Boot", "Spring Security", "MySQL"],
-    github: "https://github.com/JoseFausti/DevHype_Adiddas_Commerce",
+    github: "https://github.com/JoseFausti/UTN/tree/main/Examen-Final-Programacion",
     featured: true,
   },
   {
@@ -15,7 +15,15 @@ const projects = [
     description:
       "E-commerce completo para tienda de ropa con sistema de pagos, gestion de inventario y panel de usuario.",
     tech: ["React", "Redux", "TypeScript", "Express", "Prisma", "PostgreSQL"],
-    github: "https://github.com/JoseFausti/unbound-clothes",
+    github: "https://github.com/JoseFausti/UTN/tree/main/Proyecto-Final",
+    featured: true,
+  },
+  {
+    title: "Wallpaper Provider",
+    description:
+      "Un wallpaper provider moderno tipo Unsplash, optimizado para dispositivos móviles, escritorio y tablets. Enfocado en UI/UX, performance visual y consumo eficiente de imágenes desde CDN.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Embla Carousel", "Supabase"],
+    github: "https://github.com/JoseFausti/wallpaper-provider-p01",
     featured: true,
   },
   {
@@ -31,7 +39,7 @@ const projects = [
     description:
       "Aplicación web de gestión de héroes con CRUD completo, búsqueda y filtrado.",
     tech: ["React", "Redux", "Node.js"],
-    github: "https://github.com/JoseFausti/Programacion_3/tree/main/heroesApp/heroesApp",
+    github: "https://github.com/JoseFausti/UTN/tree/main/Programacion_3/heroesApp/heroesApp",
     featured: false,
   },
   {
@@ -39,7 +47,7 @@ const projects = [
     description:
       "App de gestión de tareas con funcionalidades de creación, edición, eliminación y marcado de tareas.",
     tech: ["React", "TypeScript", "Zustand"],
-    github: "https://github.com/JoseFausti/TodoList_DevHype-C4",
+    github: "https://github.com/JoseFausti/UTN/tree/main/TodoList_DevHype-C4",
     featured: false,
   },
 ]
