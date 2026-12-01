@@ -22,7 +22,7 @@ const projects = [
     title: "Wallpaper Provider",
     description:
       "Un wallpaper provider moderno tipo Unsplash, optimizado para dispositivos móviles, escritorio y tablets. Enfocado en UI/UX, performance visual y consumo eficiente de imágenes desde CDN.",
-    tech: ["React", "TypeScript", "Tailwind CSS", "Embla Carousel", "Supabase"],
+    tech: ["React", "TypeScript", "Tailwind CSS", "Embla-Carousel", "Supabase"],
     github: "https://github.com/JoseFausti/wallpaper-provider-p01",
     featured: true,
   },
